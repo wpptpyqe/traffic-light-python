@@ -28,44 +28,44 @@ humanLedGreen = LED(21)
 #신호등은 계속 동작해야 하므로 반복문을 사용하여 프로그램이 종료되지 않도록 한다.
 while True:
 
-    #자동차 신호등 초록불 켜기
+    #자동차 신호등 초록불 켜진다
     #on()함수는 해당 GPIO 핀을 HIGH 상태로 만들어 LED를 켜는 명령이다.
     carLedGreen.on()
 
-    #보행자 신호등 빨간불 켜기
+    #보행자 신호등 빨간불 켜진다
     humanLedRed.on()
 
     #sleep(3)은 현재 상태를 3초 동안 유지하도록 하는 명령이다.
     #초록불과 빨간불 상태를 3초 동안 유지한다.
     sleep(3)
 
-    #자동차 초록불 끄기
+    #자동차 초록불 꺼진다.
     #off()함수는 GPIO 핀을 LOW 상태로 만들어 LED를 끄는 명령이다.
     carLedGreen.off()
 
-    #보행자 빨간불 끄기
+    #보행자 빨간불 꺼진다.
     humanLedRed.off()
 
-    #자동차 노란불 켜기
+    #자동차 노란불 켜진다
     carLedYellow.on()
 
-    #노란불을 1초 동안 유지
+    #노란불을 1초 동안 유지한다.
     sleep(1)
 
-    #자동차 노란불 끄기
+    #자동차 노란불 꺼진다.
     carLedYellow.off()
 
-    #자동차 빨간불 켜기
+    #자동차 빨간불 켜진다.
     carLedRed.on()
 
-    #보행자 초록불 켜기
+    #보행자 초록불 켜진다.
     humanLedGreen.on()
 
-    #빨간불 / 초록불 상태를 3초 유지
+    #빨간불 / 초록불 상태를 3초 유지한다.
     sleep(3)
 
-    #자동차 빨간불 끄기
+    #자동차 빨간불 꺼진다.
     carLedRed.off()
 
-    #보행자 초록불 끄기
+    #보행자 초록불 꺼진다.
     humanLedGreen.off()
