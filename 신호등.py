@@ -1,5 +1,5 @@
 #gpiozero 라이브러리에서 LED 클래스를 가져온다.
-#LED 클래스는 GPIO 핀에 연결된 LED를 객체로 만들어
+#LED 클래스는 GPIO 핀에 연결된 LED를 객체로 만든다
 from gpiozero import LED
 
 #time 라이브러리에서 sleep 함수를 가져온다.
